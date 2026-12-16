@@ -1,5 +1,8 @@
 # Campus Workspace (MP5 + MP6)
+**Student:** Usha Araf (ID: C253111) · **GitHub profile:** https://github.com/Ushaiiuc
 
+- **Live site:** https://campus-workspace-bay.vercel.app
+- **GitHub repository:** https://github.com/Ushaiiuc/campus-workspace
 **CSE-2340 Software Development I, International Islamic University Chittagong**
 
 Campus Workspace is a React single-page application where students sign in with a verified institutional email (`@ac.bd`) and manage private notes. It extends the earlier **Secure Login Portal and Notes** project: the login/notes ideas from that work are now organised as a routed SPA, backed by Firebase Authentication and Cloud Firestore.
